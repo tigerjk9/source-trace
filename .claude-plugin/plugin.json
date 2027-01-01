@@ -1,0 +1,10 @@
+{
+  "name": "source-trace",
+  "version": "1.0.0",
+  "description": "Checks a finished text against its source PDFs sentence by sentence: wrong numbers, altered quotes, swapped groups and invented claims, each shown next to the highlighted line in the source. English and Korean.",
+  "author": { "name": "Dot_Connector", "url": "https://github.com/tigerjk9" },
+  "homepage": "https://github.com/tigerjk9/source-trace",
+  "repository": "https://github.com/tigerjk9/source-trace",
+  "license": "MIT",
+  "keywords": ["fact-check", "citations", "hallucination", "pdf", "research", "writing", "korean"]
+}

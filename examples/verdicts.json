@@ -1,0 +1,125 @@
+{
+ "s01": {
+  "verdict": "own"
+ },
+ "s02": {
+  "verdict": "own"
+ },
+ "s03": {
+  "verdict": "ok",
+  "page": 1,
+  "evidence": "Across nine classes, 214 pupils took part"
+ },
+ "s04": {
+  "verdict": "ok",
+  "page": 1,
+  "evidence": "classes wrote questions first (question-first group, 118 pupils"
+ },
+ "s05": {
+  "verdict": "ok",
+  "page": 1,
+  "evidence": "Each class had six lessons on light and shadow"
+ },
+ "s06": {
+  "verdict": "ok",
+  "page": 1,
+  "evidence": "The worksheets, the objects and the explanation were the same"
+ },
+ "s07": {
+  "verdict": "wrong",
+  "page": 1,
+  "evidence": "classes were not randomly assigned",
+  "note": "The paper says the opposite: teachers chose the order that suited their timetable. It repeats this as its first limitation.",
+  "fix": "Classes were not randomly assigned; teachers chose the order that suited their timetable."
+ },
+ "s08": {
+  "verdict": "wrong",
+  "page": 1,
+  "evidence": "187 completed the delayed test",
+  "note": "Digits swapped: 187, not 178 (103 + 84 = 187). The 21 days without notice are right.",
+  "fix": "In the end 187 pupils completed the delayed test, which came without notice 21 days after the last lesson."
+ },
+ "s09": {
+  "verdict": "ok",
+  "page": 1,
+  "evidence": "On the same day the groups did not differ: 15.1 points for"
+ },
+ "s10": {
+  "verdict": "wrong",
+  "page": 1,
+  "evidence": "14.2 points against 12.6, a difference of 1.6 points (d = 0.38",
+  "note": "The effect size is 0.38, not 0.58. The three point values are right.",
+  "fix": "Three weeks later the question-first group scored 14.2 and the other group 12.6, a difference of 1.6 points (d = 0.38)."
+ },
+ "s11": {
+  "verdict": "meaning",
+  "page": 1,
+  "evidence": "cannot say that the order caused the difference",
+  "note": "The paper reports an association and rules out a causal reading. It measured recall after three weeks.",
+  "fix": "In this study, writing questions first went together with better recall three weeks later."
+ },
+ "s12": {
+  "verdict": "meaning",
+  "page": 1,
+  "evidence": "Specimen (2019) reported that self-written questions raised recall by 31% over rereading",
+  "note": "The 31% comes from an earlier laboratory study with adults that the paper cites, not from these classes.",
+  "fix": "An earlier laboratory study with adults reported a 31% gain in recall over rereading."
+ },
+ "s13": {
+  "verdict": "ok",
+  "page": 1,
+  "evidence": "Pupils who wrote first also wrote more, 3.4 questions per"
+ },
+ "s14": {
+  "verdict": "wrong",
+  "page": 1,
+  "evidence": "weakly related to delayed recall (r = .17)",
+  "note": "The paper says weakly, not strongly.",
+  "fix": "The number of questions a pupil wrote was only weakly related to delayed recall (r = .17)."
+ },
+ "s15": {
+  "verdict": "meaning",
+  "page": 1,
+  "evidence": "What mattered more was whether the pupil later found an answer",
+  "note": "The paper only says an answer mattered more than the number of questions. It does not compare predictors in general.",
+  "fix": "What mattered more was whether the pupil found an answer."
+ },
+ "s16": {
+  "verdict": "wrong",
+  "page": 1,
+  "evidence": "Pupils who marked at least one of their questions as answered scored 15.0 on the delayed test, and those who marked none scored 11.9",
+  "note": "The two groups are swapped.",
+  "fix": "Pupils who marked at least one of their questions as answered scored 15.0, and those who marked none scored 11.9."
+ },
+ "s17": {
+  "verdict": "wrong",
+  "page": 1,
+  "evidence": "questions and leaving them on the board is not enough",
+  "note": "The quotation is not in the paper, which says the opposite.",
+  "fix": "The authors warn that \"collecting questions and leaving them on the board is not enough\"."
+ },
+ "s18": {
+  "verdict": "own"
+ },
+ "s19": {
+  "verdict": "ok",
+  "page": 1,
+  "evidence": "six minutes longer than the others"
+ },
+ "s20": {
+  "verdict": "unsupported",
+  "page": 1,
+  "evidence": "Teachers said that the extra time went into grouping the questions on the board",
+  "note": "The paper reports no such survey. Teachers only said where the extra time went."
+ },
+ "s21": {
+  "verdict": "own"
+ },
+ "s22": {
+  "verdict": "own"
+ },
+ "general": [
+  "The paper names a limit the article leaves out: teachers chose the order themselves, so the order may not be the cause (p. 1).",
+  "The article never names the paper."
+ ]
+}

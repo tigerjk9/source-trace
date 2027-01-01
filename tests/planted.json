@@ -1,0 +1,11 @@
+[
+  {"text": "Classes were randomly assigned", "truth": "not randomly assigned", "kind": "opposite"},
+  {"text": "178 pupils", "truth": "187", "kind": "number"},
+  {"text": "d = 0.58", "truth": "0.38", "kind": "number"},
+  {"text": "shows that writing questions first improves", "truth": "associated with; cannot say the order caused it", "kind": "strength"},
+  {"text": "raised recall by 31% over rereading", "truth": "another study, with adults", "kind": "whose finding"},
+  {"text": "strongly related", "truth": "weakly related, r = .17", "kind": "opposite"},
+  {"text": "marked none of their questions as answered scored 15.0", "truth": "the two groups are swapped", "kind": "direction"},
+  {"text": "is often enough to start a discussion", "truth": "is not enough", "kind": "quote"},
+  {"text": "Eight out of ten teachers", "truth": "not in the paper", "kind": "invented"}
+]

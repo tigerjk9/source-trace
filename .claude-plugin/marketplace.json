@@ -1,0 +1,8 @@
+{
+  "name": "source-trace",
+  "description": "Check a finished text against its source PDF, line by line",
+  "owner": { "name": "Dot_Connector", "url": "https://github.com/tigerjk9" },
+  "plugins": [
+    { "name": "source-trace", "source": "./", "description": "Every sentence of a summary, review or report gets a verdict and the highlighted line in the source PDF" }
+  ]
+}
